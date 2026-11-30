@@ -4,7 +4,7 @@ GIF·WebP·APNG 같은 움직이는 이펙트 레퍼런스를 한 보드에 펼�
 
 - **웹버전**: https://zetmasin.github.io/GIF-Viewer/
 - **현재 버전**: 윈도우 앱 1.0.0 (WebView2, 단일 exe) · UI 색은 EmberFLIP과 통일 (2026-11-30)
-- **다운로드**: [Releases](https://github.com/ZETMASIN/GIF-Viewer/releases)에서 `GIF_Viewer.exe` (저장소 파일에는 넣지 않음)
+- **다운로드**: [Releases](https://github.com/ZETMASIN/GIF-Viewer/releases)에서 `GIF_Viewer.zip` (압축 풀면 `GIF_Viewer.exe`, 저장소 파일에는 넣지 않음)
 - **자매 툴**: [EmberFLIP](https://github.com/moonseungkyu/emberflip) · [DotFLIP](https://github.com/moonseungkyu/dotflip)
 
 **`index.html`, `.nojekyll`은 옮기거나 지우지 마세요.** GitHub Pages가 이 파일을 웹버전으로 내보냅니다.
